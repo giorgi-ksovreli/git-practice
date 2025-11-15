@@ -1,1 +1,2 @@
-This is my Git practice progit ject
+This is my Git practice project for practicing
+
